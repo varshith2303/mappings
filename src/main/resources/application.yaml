@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: OTO
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/mapping?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    open-in-view: false
+    database-platform: org.hibernate.dialect.MySQLDialect
+
+server:
+  port: 8080
